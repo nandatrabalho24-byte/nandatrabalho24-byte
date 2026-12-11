@@ -27,7 +27,7 @@ Tenho interesse em desenvolvimento de sistemas, computação em nuvem, infraestr
 
 - **LinkedIn:** https://www.linkedin.com/in/fernanda-pereira-599004312/
 - **E-mail:** pereirasouzafernanda68@gmail.com
-- **Portfólio:** COLOQUE_AQUI_O_LINK_DO_SEU_PORTFOLIO
+- **Portfólio:** https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/ 
 
 ---
 
