@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá! Eu sou Fernanda Pereira 👋
 
-<!--
-**nandatrabalho24-byte/nandatrabalho24-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Engenharia de Software | Monitora de Informática
 
-Here are some ideas to get you started:
+Sou estudante de Engenharia de Software e atuo na área de informática, com experiência em ensino, orientação e acompanhamento de atividades práticas com tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em desenvolvimento de sistemas, computação em nuvem, infraestrutura tecnológica e soluções digitais.
+
+## 🚀 Tecnologias e conhecimentos
+
+- HTML, CSS e JavaScript
+- Python
+- Git e GitHub
+- AWS
+- Terraform
+- PostgreSQL
+- Flask
+
+## 💻 Projetos em destaque
+
+- **Portfólio profissional:** apresentação dos meus conhecimentos e projetos.
+- **Infraestrutura AWS:** construção e configuração de arquitetura em nuvem.
+- **Dashboard de Indicadores Econômicos:** aplicação desenvolvida com Python, Flask e PostgreSQL.
+- **Infraestrutura como Código:** automação com Terraform e GitHub Actions.
+
+## 🌐 Onde me encontrar
+
+- **LinkedIn:** https://www.linkedin.com/in/fernanda-pereira-599004312/
+- **E-mail:** pereirasouzafernanda68@gmail.com
+- **Portfólio:** COLOQUE_AQUI_O_LINK_DO_SEU_PORTFOLIO
+
+---
+
+*Em constante aprendizado e evolução na tecnologia.*
