@@ -32,7 +32,7 @@ Olá! Sou **Fernanda Pereira**, estudante de Engenharia de Software, interessada
 
 - ☁️ Infraestrutura AWS
 - ⚙️ Pipeline com Aiven.io, Terraform e CI/CD
-- 🌐 Portfólio profissional
+- 🌐 Portfólio profissional: https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/
 
 ## 📫 Contato
 
