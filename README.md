@@ -7,9 +7,6 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-6B21A8?style=for-the-badge&labelColor=090711" />
-<img src="https://img.shields.io/badge/AREA-CLOUD%20COMPUTING-9333EA?style=for-the-badge&labelColor=090711" />
-
 </div>
 
 ---
