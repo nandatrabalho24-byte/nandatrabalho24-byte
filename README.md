@@ -6,10 +6,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Software+Engineering+Student;Cloud+Computing+%7C+Desenvolvimento;Building+digital+solutions" />
 
 <br/>
-
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-6B21A8?style=for-the-badge&labelColor=090711" />
-<img src="https://img.shields.io/badge/AREA-CLOUD%20COMPUTING-9333EA?style=for-the-badge&labelColor=090711" />
-
 </div>
 
 ---
@@ -87,13 +83,6 @@ I am constantly improving my skills through practical projects, academic experie
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandatrabalho24-byte&layout=compact&hide_border=true&bg_color=090711&title_color=C084FC&text_color=E9D5FF" />
 
 <br/>
-
-<img src="https://streak-stats.demolab.com?user=nandatrabalho24-byte&hide_border=true&background=090711&ring=C084FC&fire=A855F7&currStreakLabel=D8B4FE&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=E9D5FF&dates=9B7BB5" width="85%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nandatrabalho24-byte&bg_color=090711&color=C084FC&line=9333EA&point=E9D5FF&area=true&hide_border=true" width="100%" />
-
 </div>
 
 ---
