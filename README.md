@@ -1,12 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,50:512080,100:B266FF&height=200&section=header&text=FERNANDA%20PEREIRA&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software;Cloud+Computing;Desenvolvimento+Web;Tecnologia+e+Inovacao" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,50:512080,100:B266FF&height=230&section=header&text=Fernanda%20Pereira&fontSize=55&fontColor=E9D5FF&fontAlignY=42&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descSize=16&descAlignY=65" width="100%" />
 
 </div>
-
 ---
 
 ## 👩🏻‍💻 Sobre mim
