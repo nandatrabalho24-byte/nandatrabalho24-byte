@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090711,50:512080,100\:B266FF&height=200&section=header&text=FERNANDA%20PEREIRA&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:090711,50:512080,100\:B266FF\&height=200\&section=header\&text=FERNANDA%20PEREIRA\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=SOFTWARE%20ENGINEERING%20STUDENT\&descAlignY=58\&descSize=16)" width="100%" />
 
