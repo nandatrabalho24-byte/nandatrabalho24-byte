@@ -7,6 +7,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Estudante+de+Engenharia+de+Software;Software+Engineering+Student" />
 
 
+<p align="center">
+  <a href="https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/" target="_blank">
+    <sub>↗ Acessar portfólio</sub>
+  </a>
+</p>
+
 <br/>
 </div>
 
@@ -74,7 +80,6 @@ I am constantly improving my skills through practical projects, academic experie
 
 `HTML` `CSS` `JavaScript`
 
-https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/
 ---
 
 ## 04 / GITHUB ANALYTICS
