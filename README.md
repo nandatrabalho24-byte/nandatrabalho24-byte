@@ -89,8 +89,6 @@ I am constantly improving my skills through practical projects, academic experie
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nandatrabalho24-byte&bg_color=090711&color=C084FC&line=9333EA&point=E9D5FF&area=true&hide_border=true" width="100%" />
-
 </div>
 
 ---
