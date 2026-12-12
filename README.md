@@ -1,10 +1,11 @@
 
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,50:512080,100:B266FF&height=230&section=header&text=Fernanda%20Pereira&fontSize=55&fontColor=E9D5FF&fontAlignY=42&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descSize=16&descAlignY=65" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Bodoni+Moda&weight=500&size=48&duration=1&pause=999999&color=D8B4FE&center=true&vCenter=true&repeat=false&width=650&height=85&lines=Fernanda+Pereira" alt="Fernanda Pereira" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=15&duration=3000&pause=1000&color=B266FF&center=true&vCenter=true&width=550&lines=SOFTWARE+ENGINEERING+STUDENT;CLOUD+COMPUTING+%7C+DEVELOPMENT" alt="Apresentação" />
 
 </div>
----
 
 ## 👩🏻‍💻 Sobre mim
 
