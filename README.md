@@ -1,114 +1,94 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090711,50:512080,100\:B266FF&height=200&section=header&text=FERNANDA%20PEREIRA&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:090711,50:512080,100\:B266FF\&height=200\&section=header\&text=FERNANDA%20PEREIRA\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=SOFTWARE%20ENGINEERING%20STUDENT\&descAlignY=58\&descSize=16)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,35:240A3D,70:7025B5,100:C084FC&height=220&section=header&text=Fernanda%20Pereira&fontSize=55&fontColor=F3E8FF&fontAlignY=40&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descSize=15&descColor=E9D5FF&descAlignY=62" width="100%" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+seja+bem-vindo(a)+ao+meu+perfil!;Estudante+de+Engenharia+de+Software;Explorando+Cloud+Computing+e+Desenvolvimento;Transformando+ideias+em+solu%C3%A7%C3%B5es](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=650\&lines=Ol%C3%A1%2C+seja+bem-vindo\(a\)+ao+meu+perfil!;Estudante+de+Engenharia+de+Software;Explorando+Cloud+Computing+e+Desenvolvimento;Transformando+ideias+em+solu%C3%A7%C3%B5es)." alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Software+Engineering+Student;Cloud+Computing+%7C+Desenvolvimento;Building+digital+solutions" />
-
-<br/>
-
-</div>
+\</div>
 
 ---
 
-## 01 / ABOUT ME — SOBRE MIM
+## 👩🏻‍💻 Sobre mim
 
-**PT-BR**
+Olá! Sou **Fernanda Pereira**, estudante de Engenharia de Software, apaixonada por tecnologia, inovação e desenvolvimento de soluções digitais.
 
-Estudante de Engenharia de Software, interessada em desenvolvimento de software, computação em nuvem e infraestrutura tecnológica.
+Atualmente, estou desenvolvendo meus conhecimentos em:
 
-Busco aprimorar meus conhecimentos por meio de projetos práticos, experiências acadêmicas e aprendizado contínuo.
+- 💻 Desenvolvimento Web;
+- ☁️ Computação em Nuvem (Cloud Computing);
+- ⚙️ Infraestrutura como Código (IaC);
+- 🔄 Automação e CI/CD;
+- 🗄️ Banco de Dados;
+- 🚀 Desenvolvimento de projetos acadêmicos e práticos.
 
-**EN**
+Meu objetivo é transformar conhecimento em projetos reais e evoluir constantemente na área de tecnologia.
 
-Software Engineering student interested in software development, cloud computing and technology infrastructure.
+## 💜 Tech Stack
 
-I am constantly improving my skills through practical projects, academic experiences and continuous learning.
+\<div align="center">
 
----
+### Desenvolvimento
 
-## 02 / TECHNOLOGIES — TECNOLOGIAS
+\<img src="[https://skillicons.dev/icons?i=html,css,js,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,python\&theme=dark)" />
 
-<div align="center">
+### Cloud Computing & DevOps
 
-### 💻 DEVELOPMENT
+\<img src="[https://skillicons.dev/icons?i=aws,terraform,docker,githubactions&theme=dark](https://skillicons.dev/icons?i=aws,terraform,docker,githubactions\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
+### Ferramentas
 
-### ☁️ CLOUD & DEVOPS
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postgres&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,postgres\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions&theme=dark" />
+\</div>
 
-### 🛠️ TOOLS & ENVIRONMENT
+## 📊 GitHub Analytics
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postgres&theme=dark" />
+\<div align="center">
 
-</div>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=nandatrabalho24-byte&show_icons=true&count_private=true&hide_border=true&bg_color=090711&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=nandatrabalho24-byte\&show_icons=true\&count_private=true\&hide_border=true\&bg_color=090711\&title_color=C084FC\&icon_color=A855F7\&text_color=E9D5FF\&include_all_commits=true)" />
 
----
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nandatrabalho24-byte&layout=compact&hide_border=true&bg_color=090711&title_color=C084FC&text_color=E9D5FF](https://github-readme-stats.vercel.app/api/top-langs/?username=nandatrabalho24-byte\&layout=compact\&hide_border=true\&bg_color=090711\&title_color=C084FC\&text_color=E9D5FF)" />
 
-## 03 / FEATURED PROJECTS — PROJETOS
+\<br/>
 
-### AWS Cloud Infrastructure
+\<img src="[https://streak-stats.demolab.com?user=nandatrabalho24-byte&theme=midnight-purple&hide_border=true&background=090711&ring=C084FC&fire=A855F7&currStreakLabel=C084FC](https://streak-stats.demolab.com?user=nandatrabalho24-byte\&theme=midnight-purple\&hide_border=true\&background=090711\&ring=C084FC\&fire=A855F7\&currStreakLabel=C084FC)" />
 
-**PT:** Projeto acadêmico de infraestrutura em nuvem utilizando AWS, com configuração de VPC, sub-redes, EC2, S3, IAM e balanceamento de carga.
+\</div>
 
-**EN:** Academic cloud infrastructure project using AWS, including VPC, subnets, EC2, S3, IAM and load balancing.
+## 🚀 Projetos em destaque
 
-`AWS` `VPC` `EC2` `S3` `IAM`
+**☁️ Infraestrutura AWS**
 
-### Infrastructure as Code & CI/CD
+Projeto acadêmico envolvendo arquitetura de rede em VPC, instâncias EC2, S3, IAM e balanceamento de carga.
 
-**PT:** Pipeline de automação e provisionamento de infraestrutura utilizando Terraform, GitHub Actions, Aiven.io, PostgreSQL e Render.
+**⚙️ Pipeline com Aiven.io**
 
-**EN:** Infrastructure provisioning and automation pipeline using Terraform, GitHub Actions, Aiven.io, PostgreSQL and Render.
+Projeto de Infraestrutura como Código e CI/CD utilizando Terraform, GitHub Actions, PostgreSQL e Render.
 
-`Terraform` `GitHub Actions` `PostgreSQL` `CI/CD`
+**🌐 Portfólio Profissional**
 
-### Professional Portfolio
+Desenvolvimento de um portfólio web com HTML, CSS e JavaScript, identidade visual futurista e recursos interativos.
 
-**PT:** Desenvolvimento de portfólio web com HTML, CSS e JavaScript, identidade visual futurista, animações e recursos interativos.
+[🔗(https://github.com/nandatrabalho24-byte?tab=repositories)](https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/)
 
-**EN:** Web portfolio developed with HTML, CSS and JavaScript, featuring a futuristic visual identity, animations and interactive features.
+## 📫 Vamos nos conectar?
 
-`HTML` `CSS` `JavaScript`
+\<div align="center">
 
----
+\<a href="[https://github.com/nandatrabalho24-byte](https://github.com/nandatrabalho24-byte)"> \<img src="[https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github&logoColor=C084FC](https://img.shields.io/badge/GitHub-10002B?style=for-the-badge\&logo=github\&logoColor=C084FC)" /> \</a>
 
-## 04 / GITHUB ANALYTICS
+\<a href="[https://www.linkedin.com/in/fernanda-pereira-599004312/](https://www.linkedin.com/in/fernanda-pereira-599004312/)"> \<img src="[https://img.shields.io/badge/LinkedIn-10002B?style=for-the-badge&logo=linkedin&logoColor=C084FC](https://img.shields.io/badge/LinkedIn-10002B?style=for-the-badge\&logo=linkedin\&logoColor=C084FC)" /> \</a>
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nandatrabalho24-byte&show_icons=true&hide_border=true&bg_color=090711&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandatrabalho24-byte&layout=compact&hide_border=true&bg_color=090711&title_color=C084FC&text_color=E9D5FF" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=nandatrabalho24-byte&hide_border=true&background=090711&ring=C084FC&fire=A855F7&currStreakLabel=D8B4FE&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=E9D5FF&dates=9B7BB5" width="85%" />
-
-<br/><br/>
-
-</div>
+\</div>
 
 ---
 
-## 05 / CONNECT — CONTATO
+\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:B266FF,50:512080,100:090711&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:B266FF,50:512080,100:090711\&height=100\&section=footer)" width="100%" />
 
-<a href="https://github.com/nandatrabalho24-byte">
-<img src="https://img.shields.io/badge/GITHUB-090711?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=160D25" />
-</a>
+**"Construindo o futuro, uma linha de código por vez."** 💜
 
-<a href="https://www.linkedin.com/in/fernanda-pereira-599004312/">
-<img src="https://img.shields.io/badge/LINKEDIN-090711?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=160D25" />
-</a>
+\<sub>© 2026 Fernanda Pereira | Desenvolvido com dedicação e tecnologia.\</sub>
 
-<br/><br/>
-
-<sub>SOFTWARE ENGINEERING · CLOUD COMPUTING · TECHNOLOGY</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:512080,100:090711&height=120&section=footer" width="100%" />
-
-</div>
+\</div>
