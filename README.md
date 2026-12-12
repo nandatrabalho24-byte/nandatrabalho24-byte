@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,35:240A3D,70:7025B5,100:C084FC&height=220&section=header&text=Fernanda%20Pereira&fontSize=55&fontColor=F3E8FF&fontAlignY=40&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20STUDENT&descSize=15&descColor=E9D5FF&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090711,35:240A3D,70:7025B5,100:C084FC&height=220&section=header&text=Fernanda%20Pereira&fontSize=55&fontColor=F3E8FF&fontAlignY=40" width="100%" />
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Estudante+de+Engenharia+de+Software;Software+Engineering+Student" />
