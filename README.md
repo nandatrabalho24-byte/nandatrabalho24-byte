@@ -109,7 +109,7 @@ I am constantly improving my skills through practical projects, academic experie
 
 <br/><br/>
 
-<sub>SOFTWARE ENGINEERING · CLOUD COMPUTING · TECHNOLOGY</sub>
+<sub>Tecnologia, criatividade e desenvolvimento construindo novas possibilidades.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:512080,100:090711&height=120&section=footer" width="100%" />
 
