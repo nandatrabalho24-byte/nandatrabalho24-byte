@@ -74,6 +74,7 @@ I am constantly improving my skills through practical projects, academic experie
 
 `HTML` `CSS` `JavaScript`
 
+https://nandatrabalho24-byte.github.io/Portf-lio-Fernanda-Pereira/
 ---
 
 ## 04 / GITHUB ANALYTICS
