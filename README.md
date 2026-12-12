@@ -9,7 +9,7 @@ Tenho interesse em desenvolvimento de sistemas, computação em nuvem, infraestr
 ## 🚀 Tecnologias e conhecimentos
 
 - HTML, CSS e JavaScript
-- Python
+- Python, C#, C++, Java
 - Git e GitHub
 - AWS
 - Terraform
